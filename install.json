@@ -1,0 +1,274 @@
+{
+ "format": 1,
+ "build": "20261208.1207",
+ "commit": "db40c994ed9a787c14c7d998fe7818f33a4ccf15",
+ "hub": {
+  "size": 899627
+ },
+ "files": {
+  "fonts/Archivo-ExpandedBlack.ttf": {
+   "size": 121264,
+   "stamp": "84c70415"
+  },
+  "fonts/Archivo-ExpandedBold.ttf": {
+   "size": 121668,
+   "stamp": "b2f1f873"
+  },
+  "fonts/GeistMono-Medium.ttf": {
+   "size": 101944,
+   "stamp": "89803b62"
+  },
+  "fonts/GeistMono-Regular.ttf": {
+   "size": 101868,
+   "stamp": "ebcac249"
+  },
+  "fonts/InstrumentSerif-Italic.ttf": {
+   "size": 71592,
+   "stamp": "2e67a6fd"
+  },
+  "fonts/InstrumentSerif-Regular.ttf": {
+   "size": 70012,
+   "stamp": "c6296943"
+  },
+  "fonts/Inter-Bold.ttf": {
+   "size": 343232,
+   "stamp": "98c1199a"
+  },
+  "fonts/Inter-Medium.ttf": {
+   "size": 342088,
+   "stamp": "ac014dda"
+  },
+  "fonts/Inter-Regular.ttf": {
+   "size": 341624,
+   "stamp": "45734057"
+  },
+  "fonts/Inter-SemiBold.ttf": {
+   "size": 342732,
+   "stamp": "ee36ad78"
+  },
+  "fonts/Monocraft.ttf": {
+   "size": 51996,
+   "stamp": "cf820dcf"
+  },
+  "fonts/ProggyClean.ttf": {
+   "size": 41208,
+   "stamp": "6cf07195"
+  },
+  "fonts/ProggyTiny.ttf": {
+   "size": 35656,
+   "stamp": "6184967c"
+  },
+  "img/arrow_2978718f.png": {
+   "size": 1144,
+   "stamp": "768f118e"
+  },
+  "img/chevron_5862bda1.png": {
+   "size": 1139,
+   "stamp": "d06286bf"
+  },
+  "img/dot_88aed008.png": {
+   "size": 756,
+   "stamp": "fbd2dc7f"
+  },
+  "img/esp_box_af236fc2.png": {
+   "size": 141,
+   "stamp": "9daff9cb"
+  },
+  "img/esp_corner_57de7310.png": {
+   "size": 118,
+   "stamp": "b156fc3c"
+  },
+  "img/esp_glow_4714e388.png": {
+   "size": 1078,
+   "stamp": "e4555f0c"
+  },
+  "img/esp_round_0a2b8705.png": {
+   "size": 322,
+   "stamp": "2cd515cc"
+  },
+  "img/glow_b92f0e11.png": {
+   "size": 9125,
+   "stamp": "bf37fe14"
+  },
+  "img/grain_ccc6d981.png": {
+   "size": 400055,
+   "stamp": "fb79e54f"
+  },
+  "img/icons_1fa63544.png": {
+   "size": 115312,
+   "stamp": "9d8ce5cc"
+  },
+  "img/line_d9684f60.png": {
+   "size": 100,
+   "stamp": "9e7c7ec5"
+  },
+  "img/line_glow_b4fb854c.png": {
+   "size": 152,
+   "stamp": "bea07814"
+  },
+  "img/noise_b6e30457.png": {
+   "size": 23083,
+   "stamp": "b2df1097"
+  },
+  "img/ring_1541da6c.png": {
+   "size": 6164,
+   "stamp": "60dec473"
+  },
+  "img/shock_3531fe60.png": {
+   "size": 50464,
+   "stamp": "0a9e3f12"
+  },
+  "img/speedlines_64815646.png": {
+   "size": 256910,
+   "stamp": "514985d0"
+  },
+  "img/vignette_94d218e2.png": {
+   "size": 15400,
+   "stamp": "28a08ca6"
+  },
+  "img/wm_A_ace1a1fc.png": {
+   "size": 8890,
+   "stamp": "d5f54061"
+  },
+  "img/wm_B_e3ad8d5d.png": {
+   "size": 5646,
+   "stamp": "5405b5f9"
+  },
+  "img/wm_D_0312b32a.png": {
+   "size": 6025,
+   "stamp": "5253a212"
+  },
+  "img/wm_E_f66e6465.png": {
+   "size": 1864,
+   "stamp": "c6902b42"
+  },
+  "img/wm_S_3daf2f74.png": {
+   "size": 10140,
+   "stamp": "c1d8700d"
+  },
+  "img/wm_hub_604a3cba.png": {
+   "size": 27701,
+   "stamp": "6ac3f1e9"
+  },
+  "sfx/bh_click.ogg": {
+   "size": 4876,
+   "stamp": "83c52c9b"
+  },
+  "sfx/bh_close.ogg": {
+   "size": 9915,
+   "stamp": "4ddee5dd"
+  },
+  "sfx/bh_fly_boom.ogg": {
+   "size": 37960,
+   "stamp": "c0defab6"
+  },
+  "sfx/bh_fly_land.ogg": {
+   "size": 40142,
+   "stamp": "5eb4d0b1"
+  },
+  "sfx/bh_fly_takeoff.ogg": {
+   "size": 36742,
+   "stamp": "b4f446ad"
+  },
+  "sfx/bh_fly_wind.ogg": {
+   "size": 108465,
+   "stamp": "37627fca"
+  },
+  "sfx/bh_hit_bell.ogg": {
+   "size": 6576,
+   "stamp": "8e06b231"
+  },
+  "sfx/bh_hit_blip.ogg": {
+   "size": 5293,
+   "stamp": "38994597"
+  },
+  "sfx/bh_hit_chirp.ogg": {
+   "size": 4591,
+   "stamp": "cf4d4fe4"
+  },
+  "sfx/bh_hit_clack.ogg": {
+   "size": 4804,
+   "stamp": "1247b98a"
+  },
+  "sfx/bh_hit_coin.ogg": {
+   "size": 8980,
+   "stamp": "bbae1ab6"
+  },
+  "sfx/bh_hit_ding.ogg": {
+   "size": 5681,
+   "stamp": "46d73ec6"
+  },
+  "sfx/bh_hit_glass.ogg": {
+   "size": 6759,
+   "stamp": "76f9c46e"
+  },
+  "sfx/bh_hit_kill_bass.ogg": {
+   "size": 5838,
+   "stamp": "83b91b26"
+  },
+  "sfx/bh_hit_kill_chime.ogg": {
+   "size": 8970,
+   "stamp": "c0176178"
+  },
+  "sfx/bh_hit_kill_coins.ogg": {
+   "size": 9959,
+   "stamp": "2b17f61c"
+  },
+  "sfx/bh_hit_kill_gong.ogg": {
+   "size": 8377,
+   "stamp": "de093aab"
+  },
+  "sfx/bh_hit_kill_sweep.ogg": {
+   "size": 7485,
+   "stamp": "0902b51f"
+  },
+  "sfx/bh_hit_pop.ogg": {
+   "size": 4535,
+   "stamp": "609d4d9c"
+  },
+  "sfx/bh_hit_punch.ogg": {
+   "size": 5942,
+   "stamp": "eb80888d"
+  },
+  "sfx/bh_hit_snap.ogg": {
+   "size": 5262,
+   "stamp": "82632804"
+  },
+  "sfx/bh_hit_thud.ogg": {
+   "size": 5247,
+   "stamp": "27a2376f"
+  },
+  "sfx/bh_hit_tick.ogg": {
+   "size": 4574,
+   "stamp": "550828e0"
+  },
+  "sfx/bh_hit_zap.ogg": {
+   "size": 5754,
+   "stamp": "ef1bebe8"
+  },
+  "sfx/bh_hover.ogg": {
+   "size": 5468,
+   "stamp": "070c6be0"
+  },
+  "sfx/bh_open.ogg": {
+   "size": 9834,
+   "stamp": "570fd58e"
+  },
+  "sfx/bh_saved.ogg": {
+   "size": 8968,
+   "stamp": "7c18d5a5"
+  },
+  "sfx/bh_tab.ogg": {
+   "size": 7097,
+   "stamp": "a8f5ee5b"
+  },
+  "sfx/bh_toggle_off.ogg": {
+   "size": 6695,
+   "stamp": "e5715110"
+  },
+  "sfx/bh_toggle_on.ogg": {
+   "size": 7369,
+   "stamp": "a1ccb572"
+  }
+ }
+}
